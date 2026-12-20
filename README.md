@@ -2,4 +2,5 @@
 
 ![ojithreew](https://count.getloli.com/@ojithreew?theme=booru-vp&padding=8&num=58371946)
 
-![Now Playing](https://readmeme.eu.cc/api/music.svg?musicSong=Mengenangmu&musicArtist=Kerispatih&musicListen=Now+Playing&musicPlatform=spotify&theme=classic)
+
+![Now Playing](https://readmeme.eu.cc/api/music.svg?musicSong=Mengenangmu&musicArtist=Kerispatih&musicListen=Now+Playing&musicPlatform=spotify&theme=paper)
