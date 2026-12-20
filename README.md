@@ -1,3 +1,1 @@
-<p align="center">
-  <img align="center" alt="count" src="https://count.getloli.com/@ojithreew?name=ojithreew&theme=booru-vp">
-</p>
+![ojithreew](https://count.getloli.com/@ojithreew?theme=booru-vp&padding=8&num=58371946)
