@@ -5,6 +5,8 @@
   </a>
 </p>
 
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=ojithreew&data=followers,repositories,stars&theme=darkmode)](https://github.com/ojithreew)
+
 <!-- PROFILE CARD -->
 <p align="center">
   <a href="https://github.com/ojithreew">
